@@ -1,0 +1,6 @@
+nltk
+transformers
+torch
+scikit-learn
+torchvision
+
